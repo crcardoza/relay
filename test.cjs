@@ -30,6 +30,7 @@ const { chromium } = require("playwright-core");
     );
     assert.equal(response.status(), 200);
     assert.equal(await page.title(), "Relay");
+    await page.getByText("Your name",{exact:true}).first().waitFor();
     await fill("message", "Hello team");
     await click("Send");
     await has("Hello team");

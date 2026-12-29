@@ -227,3 +227,16 @@ meter::-webkit-meter-optimum-value {
     background: white;
   }
 }
+
+:root{--control-ink:#284563}
+
+button{min-height:44px;min-width:44px}a:focus-visible,select:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+
+.control{display:grid;gap:5px;min-width:0;flex:1 1 200px}
+.control span{font-size:14px;font-weight:650}
+.control input,.control select{width:100%;min-width:0}
+form:has(.control),.tools:has(.control){align-items:end}
+form:has(.control) button,.tools:has(.control) button{min-height:48px}
+@media(max-width:600px){form:has(.control) button,.tools:has(.control) button{width:100%}}
+
+[for=nick]{flex-grow:.36}#feed{border:1px solid #d5dfe8;border-radius:12px;padding:15px;background:#f9fbfd}

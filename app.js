@@ -146,7 +146,7 @@ async function invite(a) {
 function render() {
   $("stage").innerHTML =
     controls() +
-    `<section><div id="feed" role="log"></div><form data-form="send"><input name="nick" id="nick" value="Alex" maxlength="24" required><input name="message" id="message" maxlength="400" placeholder="${t("Your message", "Tu mensaje")}" required><button>${t("Send", "Enviar")}</button></form></section>`;
+    `<section><div id="feed" role="log"></div><form data-form="send"><label class="control" for="nick"><span>${t("Your name","Tu nombre")}</span><input name="nick" id="nick" value="Alex" maxlength="24" required></label><label class="control" for="message"><span>${t("Message","Mensaje")}</span><input name="message" id="message" maxlength="400" placeholder="${t("Your message", "Tu mensaje")}" required></label><button>${t("Send", "Enviar")}</button></form></section>`;
   paint();
 }
 function paint() {
